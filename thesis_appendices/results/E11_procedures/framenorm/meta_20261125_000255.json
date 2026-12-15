@@ -1,0 +1,149 @@
+{
+ "date": "2019-03-15",
+ "pmus": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10
+ ],
+ "target": 1,
+ "features": [
+  "latency",
+  "freq",
+  "rocof",
+  "va_mag",
+  "va_ang",
+  "vb_mag",
+  "vb_ang",
+  "vc_mag",
+  "vc_ang"
+ ],
+ "attack_cols": null,
+ "const_cols": "",
+ "label": "E11c frame norm",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "code_sha": {
+  "run_e1.py": "d28bbc7ad7e3",
+  "attacks.py": "339677990dd1",
+  "epfl_data.py": "234f3d11c3b2"
+ },
+ "python": "3.14.4",
+ "torch": "2.15.0+cu132",
+ "keras": "3.15.1",
+ "gpu": "NVIDIA GeForce RTX 3080",
+ "data": [
+  {
+   "date": "2019-03-15",
+   "pid": 1,
+   "files": [
+    "pmu1__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319934,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 66,
+   "nan_rows": 0
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 2,
+   "files": [
+    "pmu2__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319919,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 81,
+   "nan_rows": 0
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 3,
+   "files": [
+    "pmu3__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319910,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 90,
+   "nan_rows": 0
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 4,
+   "files": [
+    "pmu4__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319962,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 38,
+   "nan_rows": 0
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 5,
+   "files": [
+    "pmu5__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319903,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 97,
+   "nan_rows": 0
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 6,
+   "files": [
+    "pmu6__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319917,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 83,
+   "nan_rows": 0
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 10,
+   "files": [
+    "pmu10__2019_March_15_tar_gz.parquet"
+   ],
+   "rows_in": 4319940,
+   "no_timestamp": 0,
+   "off_grid": 0,
+   "outside_day": 0,
+   "duplicates": 0,
+   "missing_rows": 60,
+   "nan_rows": 0
+  }
+ ],
+ "frames_with_filled_rows": 227,
+ "hours": "chrono",
+ "norm": "frame",
+ "batch": 512,
+ "grad_accum_start": 1,
+ "started": "2026-11-25T00:02:55.502352"
+}

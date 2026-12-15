@@ -1,0 +1,6 @@
+# Environment for E12 (Alvin's published Appendix A code on TensorFlow), 25 Nov 2026,
+# from ~/.venvs/alvin-tf on Prof. Uludag's machine. Python 3.11.18. Used only by exp/run_e12_alvin_code.sh.
+tensorflow==2.15.1
+numpy==1.26.4
+pandas==1.5.3
+scikit-learn==1.9.1

@@ -1,0 +1,105 @@
+{
+ "date": "2019-03-15",
+ "pmus": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10
+ ],
+ "target": 1,
+ "features": [
+  "latency",
+  "freq",
+  "rocof",
+  "va_mag",
+  "va_ang",
+  "vb_mag",
+  "vb_ang",
+  "vc_mag",
+  "vc_ang"
+ ],
+ "attack_cols": null,
+ "label": "e1c-alvin-prep",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "code_sha": {
+  "run_e1.py": "a67657f4c8fa",
+  "attacks.py": "339677990dd1",
+  "epfl_data.py": "c891b25741df"
+ },
+ "python": "3.14.4",
+ "torch": "2.15.0+cu132",
+ "keras": "3.15.1",
+ "gpu": "NVIDIA GeForce RTX 3080",
+ "data": [
+  {
+   "date": "2019-03-15",
+   "pid": 1,
+   "rows": 4319934,
+   "padded_rows": 66,
+   "short_hours": 11,
+   "prep": "alvin"
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 2,
+   "rows": 4319919,
+   "padded_rows": 81,
+   "short_hours": 19,
+   "prep": "alvin"
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 3,
+   "rows": 4319910,
+   "padded_rows": 90,
+   "short_hours": 20,
+   "prep": "alvin"
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 4,
+   "rows": 4319962,
+   "padded_rows": 38,
+   "short_hours": 19,
+   "prep": "alvin"
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 5,
+   "rows": 4319903,
+   "padded_rows": 97,
+   "short_hours": 19,
+   "prep": "alvin"
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 6,
+   "rows": 4319917,
+   "padded_rows": 83,
+   "short_hours": 17,
+   "prep": "alvin"
+  },
+  {
+   "date": "2019-03-15",
+   "pid": 10,
+   "rows": 4319940,
+   "padded_rows": 60,
+   "short_hours": 8,
+   "prep": "alvin"
+  }
+ ],
+ "frames_with_filled_rows": 0,
+ "hours": "chrono",
+ "batch": 512,
+ "grad_accum_start": 1,
+ "started": "2026-11-23T21:17:33.468642"
+}

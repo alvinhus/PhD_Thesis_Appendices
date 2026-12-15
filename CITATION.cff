@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the dissertation below (preferred) and, where relevant, the companion paper."
+title: "PhD Thesis Code Appendices: PMU Data-Integrity Attack Detection"
+type: software
+authors:
+  - family-names: "Huseinović"
+    given-names: "Alvin"
+    orcid: "https://orcid.org/0000-0003-3462-4180"
+    affiliation: "Faculty of Electrical Engineering, University of Sarajevo"
+  - family-names: "Uludag"
+    given-names: "Suleyman"
+    affiliation: "Department of Computer Science, University of Michigan-Flint"
+repository-code: "https://github.com/alvinhus/PhD_Thesis_Appendices"
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "Countering Data Integrity Attacks in the Power Grid: An Evaluation of Deep Learning on Real Synchrophasor Data"
+  authors:
+    - family-names: "Huseinović"
+      given-names: "Alvin"
+  institution:
+    name: "University of Sarajevo, Faculty of Electrical Engineering"
+  year: 2026
+  notes: "PhD dissertation; advisor Prof. Suleyman Uludag."
+references:
+  - type: article
+    title: "What Single-Day Evaluations Miss: Re-Evaluating a CNN Detector of Attacks on Real PMU Data"
+    authors:
+      - family-names: "Huseinović"
+        given-names: "Alvin"
+      - family-names: "Bisgin"
+        given-names: "Halil"
+      - family-names: "Uludag"
+        given-names: "Suleyman"
+    journal: "IEEE Access"
+    year: 2026
+    notes: "Submitted; update volume/pages/DOI once published. Companion paper to the dissertation above; code and data are shared."
